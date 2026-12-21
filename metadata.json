@@ -1,0 +1,6 @@
+{
+  "name": "GoogleAds MCP Server Builder & Chat Sandbox",
+  "description": "Workspace chat-first bertenaga AI untuk merancang, menguji simulasi audit GAQL, dan mengunduh proyek lengkap Google Ads MCP Server (Python FastMCP & TypeScript SDK).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

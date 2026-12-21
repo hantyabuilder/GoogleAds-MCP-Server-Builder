@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-canvas: #0b0f17;
+  --color-surface: #101622;
+  --color-surface-elevated: #151d2c;
+  --color-surface-hover: #1b2538;
+  --color-border-hairline: #1f2a3d;
+  --color-border-strong: #2d3b55;
+  --color-gads-blue: #4285f4;
+  --color-gads-blue-hover: #3374e0;
+  --color-gads-emerald: #10b981;
+  --color-gads-amber: #f59e0b;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: #e2e8f0;
+  }
+
+  code,
+  pre,
+  kbd,
+  samp {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Clean, restrained scrollbars for dark slate IDE panes */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #243147;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334563;
+}
+
+/* Subtle transition curve */
+.ease-studio {
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
